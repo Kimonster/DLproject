@@ -1,0 +1,30 @@
+# ==========================
+# 用户指定屏蔽 (User Specific)
+# ==========================
+scripts2/
+trained_models/
+wandb/
+results/
+
+# ==========================
+# Python 标准屏蔽
+# ==========================
+# 字节码编译文件
+__pycache__/
+*.pyc
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+
+# 虚拟环境 (Virtual Environments)
+# 根据你的命名习惯保留或修改
+venv/
+env/
+.env
+
+# ==========================
+# 操作系统/IDE 产生的垃圾文件
+# ==========================
+.DS_Store
+.idea/
+.vscode/

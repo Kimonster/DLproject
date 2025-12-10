@@ -1,0 +1,7 @@
+--------------------------------------------------
+Batch Inference Complete.
+Processed 284 images.
+Average PSNR:  15.4322
+Average SSIM:  0.5624
+Average LPIPS: 0.3820
+--------------------------------------------------
